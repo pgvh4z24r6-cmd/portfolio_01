@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>有限会社ブレイクスルー</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#top" class="navbar__logo">有限会社ブレイクスルー</a>
+      <nav class="navbar__nav">
+        <a href="#top">トップ</a>
+        <a href="#about">法人概要</a>
+        <a href="#environment">働く環境</a>
+        <a href="#interview">インタビュー</a>
+        <a href="#jobs">募集要項</a>
+        <a href="#entry" class="btn-entry">エントリー</a>
+      </nav>
+      <button class="navbar__hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar__mobile" id="mobile-menu">
+      <a href="#top">トップ</a>
+      <a href="#about">法人概要</a>
+      <a href="#environment">働く環境</a>
+      <a href="#interview">インタビュー</a>
+      <a href="#jobs">募集要項</a>
+      <a href="#entry" class="btn-entry">エントリー</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="top">
+      <div class="hero__bg">
+        <img src="images/FV_s.jpg" alt="笑顔で話す介護スタッフと高齢者">
+      </div>
+      <div class="hero__content">
+        <div class="hero__body">
+          <h1 class="hero__title">介護の「あたりまえ」を、<br>もう一度先へ</h1>
+          <p class="hero__subtitle">24時間365日、医療と暮らしの<br>安心を届ける地域ケアグループ</p>
+          <div class="hero__buttons">
+            <a href="#jobs" class="btn-primary">募集要項を見る &rsaquo;</a>
+            <a href="#about" class="btn-secondary">法人について</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-title">
+          <span class="title-en">About Us</span>
+          <h2>法人概要</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__image">
+            <img src="images/gaiyo.png" alt="有限会社ブレイクスルーの施設外観">
+          </div>
+          <div class="about__text">
+            <h3>有限会社ブレイクスルーについて</h3>
+            <p>尾道市、因島、三次市、府中町を中心に、グループホーム・住宅型施設・小規模多機能・看護小規模多機能・デイサービス・訪問看護・訪問介護など、多様なサービスを展開しております。</p>
+            <p>医療・看護・介護が一体となり、<strong>「住み慣れた地域で、自分らしく暮らし続ける」</strong>ことを支えています。</p>
+            <div class="about__mission">
+              <h4>私たちのミッション</h4>
+              <p>ご利用者様とそのご家族が、住み慣れた地域で安心して生活を送れるよう、真心を込めた質の高いケアを提供し、地域社会に貢献します。</p>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center; margin-top:2rem;">
+          <a href="#jobs" class="btn-primary">詳しくはこちら</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Roles ===== -->
+    <section class="roles">
+      <div class="container">
+        <div class="section-title">
+          <span class="title-en">Career Paths</span>
+          <h2>多様な人材が活躍できる仕事</h2>
+        </div>
+        <div class="roles__grid">
+
+          <div class="role-card">
+            <img src="images/kaigosi.png" alt="介護職の仕事風景" class="role-card__image">
+            <div class="role-card__body">
+              <h3 class="role-card__title">
+                <svg class="role-card__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                介護職
+              </h3>
+              <p class="role-card__text">利用者さまが住み慣れた地域で、その人らしく暮らし続けられるよう日常生活を支えるお仕事です。食事や入浴、排泄などの身体介助だけでなく、利用者さまの想いや生活スタイルを大切にしながら関わります。<br><br>「今日はどんなことをして過ごしたいか」を一緒に考えながら、その方らしい時間をつくっていきます。職員同士で支え合いながら、利用者さまの笑顔や安心につながるケアを大切にしています。</p>
+            </div>
+          </div>
+
+          <div class="role-card">
+            <img src="images/caremanager.png" alt="ケアマネージャーの仕事風景" class="role-card__image">
+            <div class="role-card__body">
+              <h3 class="role-card__title">
+                <svg class="role-card__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                ケアマネージャー
+              </h3>
+              <p class="role-card__text">利用者さまやご家族の想いを大切にしながら、安心して生活できる環境を整えるお仕事です。ケアプランの作成から多職種連携まで、利用者さまの生活全体をサポートします。<br><br>常に最適なケアが提供できるよう、定期的な訪問や見直しを行い、安心できる毎日をデザインします。</p>
+            </div>
+          </div>
+
+          <div class="role-card">
+            <img src="images/nurse.png" alt="看護師の仕事風景" class="role-card__image">
+            <div class="role-card__body">
+              <h3 class="role-card__title">
+                <svg class="role-card__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                看護師
+              </h3>
+              <p class="role-card__text">利用者さまが安心して生活できるよう、健康管理や医療面からサポートするお仕事です。日々の体調管理や医療処置、服薬管理などを行いながら、利用者さまやご家族の不安にも寄り添います。<br><br>医師や介護職、リハビリ職など多職種と連携しながら、チームで利用者さまの生活を支えていきます。医療だけでなく「生活の中の看護」を大切にしながら、利用者さまに寄り添ったケアを行っています。</p>
+            </div>
+          </div>
+
+          <div class="role-card">
+            <img src="images/rihabiri.png" alt="リハビリ職の仕事風景" class="role-card__image">
+            <div class="role-card__body">
+              <h3 class="role-card__title">
+                <svg class="role-card__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"></circle><path d="M6.5 8a2 2 0 0 0-1.905 1.46L2 17h5l1 5h8l1-5h5l-2.595-7.54A2 2 0 0 0 17.5 8z"></path></svg>
+                リハビリ職
+              </h3>
+              <p class="role-card__text">利用者さまが自分らしく生活を続けられるよう、身体機能や生活動作の維持・向上を支援するお仕事です。歩行や日常動作の訓練だけでなく、生活環境の調整やご家族へのアドバイスなども行います。<br><br>一人ひとりの身体状況や生活スタイルに合わせてリハビリを行い、無理なく続けられる支援を大切にしています。利用者さまが「できること」を増やし、安心して生活できるようサポートします。</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Benefits ===== -->
+    <section class="benefits" id="environment">
+      <div class="container">
+        <div class="section-title">
+          <span class="title-en">Work Style</span>
+          <h2>ブレークスルーの働きやすさ</h2>
+          <p>職員が安心して長く働ける環境を整えています</p>
+        </div>
+        <div class="benefits__grid">
+
+          <div class="benefit-card">
+            <div class="benefit-card__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path></svg></div>
+            <div class="benefit-card__body"><h4>年2回、年間2.2ヶ月分の賞与</h4><p>前年度実績</p></div>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-card__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div>
+            <div class="benefit-card__body"><h4>ほぼ定時で退勤可！</h4><p>メリハリのある働き方</p></div>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-card__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg></div>
+            <div class="benefit-card__body"><h4>育児休暇取得実績あり</h4><p>子育て支援充実</p></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Interview ===== -->
+    <section class="interview" id="interview">
+      <div class="container">
+        <div class="section-title">
+          <span class="title-en">Interview</span>
+          <h2>社員インタビュー</h2>
+        </div>
+        <div class="interview__card">
+          <div class="interview__photo">
+            <img src="images/interview.png" alt="社員インタビュー 村上佳奈美さん">
+          </div>
+          <div class="interview__content">
+            <span class="interview__badge">介護支援専門員（ケアマネジャー）</span>
+            <h3 class="interview__name">村上 佳奈美</h3>
+            <p class="interview__q">看多機ケアマネジャーの仕事について教えてください。</p>
+            <p class="interview__a">看護小規模多機能型居宅介護（看多機）は、通い、訪問介護、訪問看護、泊まりの4つのサービスを一体的に行い、利用者の自宅での生活を支える事業所です。看多機では、登録している利用者（最大29名）を担当します。</p>
+            <p class="interview__a" style="margin-top:1rem;">直接介護に入ることで利用者の状況を深く理解し、ケアプランに反映させています。生活全体を面として見つつ、主治医・福祉用具事業所・地域の社会資源・看多機の多職種と連携し、利用者・家族をサポートします。</p>
+
+            <p class="interview__q" style="margin-top:2rem;">仕事のやりがいについて教えてください。</p>
+            <p class="interview__a">利用者さまが「ありがとう」と言ってくださる瞬間が、何よりの原動力です。在宅での生活を続けることが難しいと言われた方が、チームで支えることで自宅に戻れたときの喜びは格別です。</p>
+            <p class="interview__a" style="margin-top:1rem;">医療・介護・看護のプロが連携して一人の利用者さまを支える環境は、ここならではだと感じています。多職種のメンバーと知恵を出し合いながら仕事ができることが、日々の充実感につながっています。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Jobs ===== -->
+    <section class="jobs" id="jobs">
+      <div class="container">
+        <div class="section-title">
+          <span class="title-en">Open Positions</span>
+          <h2>募集要項</h2>
+          <p>各職種の詳しい募集内容・条件はこちらからご確認ください。</p>
+        </div>
+        <div class="jobs__tabs" role="tablist" aria-label="雇用区分">
+          <button type="button" class="jobs__tab is-active" data-tab="regular" role="tab" aria-selected="true">正規社員</button>
+          <button type="button" class="jobs__tab" data-tab="nonregular" role="tab" aria-selected="false">非正規社員</button>
+        </div>
+
+        <div class="jobs__panel is-active" data-panel="regular" role="tabpanel">
+          <div class="jobs__grid">
+            <a href="#" class="job-card"><span class="job-card__title">介護職（正社員）</span><svg class="job-card__arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+            <a href="#" class="job-card"><span class="job-card__title">看護師（正社員）</span><svg class="job-card__arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+            <a href="#" class="job-card"><span class="job-card__title">理学療法士（正社員）</span><svg class="job-card__arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+            <a href="#" class="job-card"><span class="job-card__title">作業療法士（正社員）</span><svg class="job-card__arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+            <a href="#" class="job-card"><span class="job-card__title">ケアマネージャー（正社員）</span><svg class="job-card__arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+
+        <div class="jobs__panel" data-panel="nonregular" role="tabpanel" hidden>
+          <div class="jobs__grid">
+            <a href="#" class="job-card"><span class="job-card__title">介護職（パート・アルバイト）</span><svg class="job-card__arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+            <a href="#" class="job-card"><span class="job-card__title">看護師（パート・アルバイト）</span><svg class="job-card__arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+            <a href="#" class="job-card"><span class="job-card__title">調理スタッフ（パート）</span><svg class="job-card__arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Entry Form ===== -->
+    <section class="entry" id="entry">
+      <div class="entry__inner">
+        <div class="entry__card">
+          <div class="entry__header">
+            <span class="title-en">Entry Form</span>
+            <h2>エントリーフォーム</h2>
+            <p>お気軽にご応募・お問い合わせください。</p>
+          </div>
+
+          <form id="entry-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">お名前 <span class="required">*</span></label>
+                <input type="text" class="form-input" placeholder="山田 太郎" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">フリガナ <span class="required">*</span></label>
+                <input type="text" class="form-input" placeholder="ヤマダ タロウ" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">メールアドレス <span class="required">*</span></label>
+                <input type="email" class="form-input" placeholder="example@mail.com" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">電話番号 <span class="required">*</span></label>
+                <input type="tel" class="form-input" placeholder="090-1234-5678" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">生年月日 <span class="required">*</span></label>
+                <input type="date" class="form-input" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">郵便番号 <span class="required">*</span></label>
+                <input type="text" class="form-input" placeholder="123-4567" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">都道府県 <span class="required">*</span></label>
+                <select class="form-select" required>
+                  <option value="">選択してください</option>
+                  <option value="北海道">北海道</option>
+                  <option value="青森県">青森県</option>
+                  <option value="岩手県">岩手県</option>
+                  <option value="宮城県">宮城県</option>
+                  <option value="秋田県">秋田県</option>
+                  <option value="山形県">山形県</option>
+                  <option value="福島県">福島県</option>
+                  <option value="茨城県">茨城県</option>
+                  <option value="栃木県">栃木県</option>
+                  <option value="群馬県">群馬県</option>
+                  <option value="埼玉県">埼玉県</option>
+                  <option value="千葉県">千葉県</option>
+                  <option value="東京都">東京都</option>
+                  <option value="神奈川県">神奈川県</option>
+                  <option value="新潟県">新潟県</option>
+                  <option value="富山県">富山県</option>
+                  <option value="石川県">石川県</option>
+                  <option value="福井県">福井県</option>
+                  <option value="山梨県">山梨県</option>
+                  <option value="長野県">長野県</option>
+                  <option value="岐阜県">岐阜県</option>
+                  <option value="静岡県">静岡県</option>
+                  <option value="愛知県">愛知県</option>
+                  <option value="三重県">三重県</option>
+                  <option value="滋賀県">滋賀県</option>
+                  <option value="京都府">京都府</option>
+                  <option value="大阪府">大阪府</option>
+                  <option value="兵庫県">兵庫県</option>
+                  <option value="奈良県">奈良県</option>
+                  <option value="和歌山県">和歌山県</option>
+                  <option value="鳥取県">鳥取県</option>
+                  <option value="島根県">島根県</option>
+                  <option value="岡山県">岡山県</option>
+                  <option value="広島県">広島県</option>
+                  <option value="山口県">山口県</option>
+                  <option value="徳島県">徳島県</option>
+                  <option value="香川県">香川県</option>
+                  <option value="愛媛県">愛媛県</option>
+                  <option value="高知県">高知県</option>
+                  <option value="福岡県">福岡県</option>
+                  <option value="佐賀県">佐賀県</option>
+                  <option value="長崎県">長崎県</option>
+                  <option value="熊本県">熊本県</option>
+                  <option value="大分県">大分県</option>
+                  <option value="宮崎県">宮崎県</option>
+                  <option value="鹿児島県">鹿児島県</option>
+                  <option value="沖縄県">沖縄県</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">住所 <span class="required">*</span></label>
+                <input type="text" class="form-input" placeholder="尾道市..." required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">希望職種 <span class="required">*</span></label>
+              <select class="form-select" required>
+                <option value="">希望職種を選択</option>
+                <option value="介護職（正）">介護職（正社員）</option>
+                <option value="介護職">介護職（パート）</option>
+                <option value="看護師（正）">看護師（正社員）</option>
+                <option value="看護師">看護師（パート）</option>
+                <option value="理学療法士">理学療法士</option>
+                <option value="作業療法士">作業療法士</option>
+                <option value="ケアマネ">ケアマネージャー</option>
+                <option value="調理">調理スタッフ</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">自己PRなど</label>
+              <textarea class="form-textarea" rows="5" placeholder="ご自由にお書きください。"></textarea>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn-submit">送信する</button>
+            </div>
+          </form>
+
+          <div class="entry__success" id="entry-success" style="display:none;">
+            <div class="entry__success-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <h3>送信完了しました</h3>
+            <p>ご応募ありがとうございます。担当者より数日以内にご連絡いたします。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="title-en">Breakthrough</span>
+        <h2>有限会社ブレイクスルー</h2>
+        <p>医療と暮らしの安心を届ける地域ケアグループ</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#top">トップ</a>
+        <a href="#about">法人概要</a>
+        <a href="#jobs">募集要項</a>
+        <a href="#entry">エントリー</a>
+      </nav>
+    </div>
+    <div class="footer__copy">
+      <p>&copy; 2026 Breakthrough Co., Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => mobileMenu.classList.toggle('is-open'));
+    mobileMenu.querySelectorAll('a').forEach(l => l.addEventListener('click', () => mobileMenu.classList.remove('is-open')));
+
+    const jobTabs = document.querySelectorAll('.jobs__tab');
+    const jobPanels = document.querySelectorAll('.jobs__panel');
+    jobTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.tab;
+
+        jobTabs.forEach((t) => {
+          t.classList.remove('is-active');
+          t.setAttribute('aria-selected', 'false');
+        });
+        tab.classList.add('is-active');
+        tab.setAttribute('aria-selected', 'true');
+
+        jobPanels.forEach((panel) => {
+          const isActive = panel.dataset.panel === target;
+          panel.hidden = !isActive;
+          panel.classList.toggle('is-active', isActive);
+        });
+      });
+    });
+
+    document.getElementById('entry-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('entry-form').style.display = 'none';
+      document.getElementById('entry-success').style.display = 'block';
+    });
+  </script>
+
+</body>
+</html>
